@@ -1,3 +1,4 @@
+score = 0
 secret_number = 7
 guess = int(input("Enter a number: "))
 
@@ -8,4 +9,5 @@ while guess != secret_number:
         print("Number is too low, try again!")
     guess = int(input("Enter a number: "))
 
-print("You guessed correctly.")
+score +=1
+print(f"You guessed correctly! Score: {score}")
